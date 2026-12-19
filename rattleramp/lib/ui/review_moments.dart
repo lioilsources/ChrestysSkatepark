@@ -13,9 +13,8 @@ import '../core/ride_sim.dart';
 /// `version` of `pubspec.yaml`; `test/review_prompt_test.dart` keeps them equal.
 const kAppVersion = '1.0.0';
 
-/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`); null
-/// until the app is on the App Store.
-const String? kAppStoreId = null;
+/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`).
+const String? kAppStoreId = '6826153199';
 
 /// Whether "Rate the app" has a store page to open: iOS needs the id.
 bool get canOpenStorePage => !kIsWeb && (kAppStoreId != null || defaultTargetPlatform == TargetPlatform.android);
