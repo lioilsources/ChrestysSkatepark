@@ -1,4 +1,4 @@
-Skatepark: Chřestýš (in-app title RattleRamp) is a 2D skate game on a U-ramp, made for the guest tablet at the U Chřestýše bar next to a skate park. There is no account, login, chat, user-generated content, leaderboard, network access, ads or in-app purchase; nothing is saved or collected.
+Skatepark: Chřestýš (in-app title RattleRamp) is a 2D skate game on a U-ramp, made for the guest tablet at the U Chřestýše bar next to a skate park. There is no account, login, chat, user-generated content, leaderboard, network access, ads or in-app purchase; nothing is collected and no scores are saved. The app only keeps a few local numbers that decide when it may show the system rating prompt.
 
 The interface text is in Czech (trick names and timing calls are English skate terms). The app runs in landscape only.
 
