@@ -11,6 +11,7 @@ import '../game/avatar_sprites.dart';
 import '../game/rattle_game.dart';
 import 'app.dart';
 import 'pattern_painter.dart';
+import 'review_moments.dart';
 import 'stat_card.dart';
 import 'swipe_grid.dart';
 import 'theme.dart';
@@ -128,6 +129,7 @@ class _RideScreenState extends State<RideScreen> {
   void _onFinished(RideSim sim) {
     setState(() => finished = sim);
     _doneTimer = Timer(const Duration(seconds: 10), widget.onDone);
+    reviewAfterRide(landed: sim.stats.landed, bailReason: sim.bailReason);
   }
 
   /// Three tricks that fit the current speed, so copying a hint can't bail.

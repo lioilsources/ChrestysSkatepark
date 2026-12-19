@@ -1,10 +1,12 @@
 import 'package:flame/game.dart';
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 
 import '../core/trick_defs.dart';
 import '../game/avatar_sprites.dart';
 import '../game/rattle_game.dart';
 import 'app.dart';
+import 'review_moments.dart';
 import 'theme.dart';
 import 'tuning_panel.dart';
 
@@ -112,6 +114,18 @@ class _AttractScreenState extends State<AttractScreen> with SingleTickerProvider
                   onTap: () => widget.settings.style = widget.settings.style.next,
                 ),
               ),
+              // Opens the store page, never the native review dialog.
+              if (canOpenStorePage)
+                Positioned(
+                  top: 80,
+                  right: 24,
+                  child: _BigButton(
+                    label: 'OHODNOTIT APPKU',
+                    color: Palette.dim,
+                    small: true,
+                    onTap: Ol1nLiveOps.review.openStorePage,
+                  ),
+                ),
               // Hidden: 3 s long press in the top-left corner (PIN comes in M4).
               Positioned(
                 left: 0,

@@ -28,6 +28,8 @@ assets/tricks.json   trick definitions
 
 Web port (Babylon.js, `../babylon/`, live at `/play/` on the repo's GitHub Pages): see `../docs/babylon.md`; after changing `lib/core/` run `dart run tool/dump_vectors.dart` and commit `../babylon/test/golden/`.
 
+Review prompt: `ol1n_liveops` decides, `lib/ui/review_moments.dart` only reports the end of a ride. No own star dialog.
+
 ## Commands
 
 ```bash
