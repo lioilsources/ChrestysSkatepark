@@ -50,12 +50,10 @@ Future<void> startReviewPrompt() async {
 }
 
 /// The ride is over and its card is on screen. Landing a trick counts, only a
-/// ride without a bail may ask for a review, a bail holds the prompt back.
+/// ride without a bail may ask for a review. A bail is part of the game, not a
+/// negative signal (that would mute the prompt for 14 days).
 void reviewAfterRide({required int landed, required BailReason? bailReason}) {
-  if (landed > 0) Ol1nLiveOps.coreAction('ride_finished');
-  if (bailReason != null) {
-    Ol1nLiveOps.review.negativeSignal('bail');
-  } else if (landed > 0) {
-    Ol1nLiveOps.review.happyMoment('clean_ride');
-  }
+  if (landed == 0) return;
+  Ol1nLiveOps.coreAction('ride_finished');
+  if (bailReason == null) Ol1nLiveOps.review.happyMoment('clean_ride');
 }
