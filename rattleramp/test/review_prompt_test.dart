@@ -20,7 +20,7 @@ class _Platform implements ReviewPlatform {
 }
 
 /// The app reports its success; ol1n_liveops decides (its rules are tested
-/// there). Here: a clean ride after enough use asks once, a bail holds it.
+/// there). Here: a clean ride after enough use asks once, a bail does not ask.
 void main() {
   final start = DateTime(2026, 12, 19, 10);
   late DateTime now;
@@ -66,11 +66,15 @@ void main() {
     expect(metered, ['core_action', 'review_requested']);
   });
 
-  test('a bail holds the prompt back', () async {
+  test('a bail does not ask and does not mute a later clean ride', () async {
     reviewAfterRide(landed: 3, bailReason: BailReason.timingMiss);
-    reviewAfterRide(landed: 3, bailReason: null);
     await settle();
     expect(platform.asked, 0);
+    expect(metered, ['core_action']);
+
+    reviewAfterRide(landed: 3, bailReason: null);
+    await settle();
+    expect(platform.asked, 1);
   });
 
   test('a ride without a trick is not a success', () async {
