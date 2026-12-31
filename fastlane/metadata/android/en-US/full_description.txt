@@ -17,4 +17,4 @@ WHAT'S INSIDE
 
 Rides are short. Scores are not saved between rides and there are no accounts, ads or in-app purchases. The game works fully offline and collects no data.
 
-The menus and messages are in Czech; trick names and timing calls (PERFECT, BAIL!) use the usual English skate terms. Made for the tablet at the U Chřestýše bar next to the skate park; best played in landscape on a tablet, also runs on phones.
+Menus and messages come in 45 languages; trick names and timing calls (PERFECT, BAIL!) use the usual English skate terms. Made for the tablet at the U Chřestýše bar next to the skate park; best played in landscape on a tablet, also runs on phones.

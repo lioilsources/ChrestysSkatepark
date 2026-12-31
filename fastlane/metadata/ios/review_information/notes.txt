@@ -1,6 +1,6 @@
 Skatepark: Chřestýš (in-app title RattleRamp) is a 2D skate game on a U-ramp, made for the guest tablet at the U Chřestýše bar next to a skate park. There is no account, login, chat, user-generated content, leaderboard, network access, ads or in-app purchase; nothing is collected and no scores are saved. The app only keeps a few local numbers that decide when it may show the system rating prompt.
 
-The interface text is in Czech (trick names and timing calls are English skate terms). The app runs in landscape only.
+The interface follows the device language, 45 languages (trick names and timing calls are English skate terms). The app runs in landscape only.
 
 How to use: tap anywhere on the title screen ("TAPNI A JEĎ" = tap and ride). Pick a rider and tap "JEĎ!" (or wait 5 s). During the ride, draw a pattern on the 3×3 grid in the bottom-right corner and lift the finger when the shrinking ring reaches the edge of the ramp: around the edge = spin, through the centre = grab (e.g. middle row left-to-right = Indy), the diamond = flip. The hint strip at the bottom shows three tricks that currently fit. Wrong timing or an unknown pattern ends the ride with a score card; tap it to return. "TRICK BOOK" lists every trick with its pattern, "PRO ×1,5" starts a ride without hints, "STYL" switches the art style.
 
