@@ -17,6 +17,10 @@
   "@proButton": {
     "description": "Button that starts a Pro ride (score ×1.5, no hints)."
   },
+  "rateApp": "OHODNOTIT APPKU",
+  "@rateApp": {
+    "description": "Attract screen button that opens the store page to rate the app."
+  },
   "styleButton": "STYL: {style}",
   "@styleButton": {
     "description": "Art style switch button.",

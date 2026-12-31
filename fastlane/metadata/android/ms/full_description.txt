@@ -1,4 +1,4 @@
-RattleRamp ialah permainan skate 2D di U-ramp. Lukis helah dengan satu jari pada grid 3×3 dan lepaskan tepat ketika pemain menyentuh coping.
+Skatepark: Chřestýš ialah permainan skate 2D di U-ramp. Lukis helah dengan satu jari pada grid 3×3 dan lepaskan tepat ketika pemain menyentuh coping.
 
 • Sepanjang tepi = spin, melalui tengah = grab, rombus = flip
 • Rangkaikan helah dalam satu lakaran menjadi combo – McTwist, Rodeo, 540 Japan dan lagi

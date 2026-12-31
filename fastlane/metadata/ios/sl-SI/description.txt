@@ -1,4 +1,4 @@
-RattleRamp je 2D skate igra na U-rampi. Trike rišeš z enim prstom v mrežo 3×3 in ga spustiš natanko takrat, ko rolkar doseže rob rampe.
+Skatepark: Chřestýš je 2D skate igra na U-rampi. Trike rišeš z enim prstom v mrežo 3×3 in ga spustiš natanko takrat, ko rolkar doseže rob rampe.
 
 • Po robu = spin, čez sredino = grab, romb = flip
 • Poveži trike v eni potezi v kombo – McTwist, Rodeo, 540 Japan in drugi

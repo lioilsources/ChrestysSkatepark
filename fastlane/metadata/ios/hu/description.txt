@@ -1,4 +1,4 @@
-A RattleRamp egy 2D gördeszkás játék U-rámpán. A trükköket egy ujjal rajzolod egy 3×3-as rácsra, és pont akkor engeded el, amikor a deszkás eléri a peremet.
+A Skatepark: Chřestýš egy 2D gördeszkás játék U-rámpán. A trükköket egy ujjal rajzolod egy 3×3-as rácsra, és pont akkor engeded el, amikor a deszkás eléri a peremet.
 
 • A szélén körbe = spin, középen át = grab, rombusz = flip
 • Fűzd kombókká a trükköket egy húzással – McTwist, Rodeo, 540 Japan és mások

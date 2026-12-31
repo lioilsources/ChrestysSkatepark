@@ -20,6 +20,9 @@ class L10nPa extends L10n {
   String get proButton => 'PRO ×1.5';
 
   @override
+  String get rateApp => 'ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ';
+
+  @override
   String styleButton(String style) {
     return 'ਸ਼ੈਲੀ: $style';
   }

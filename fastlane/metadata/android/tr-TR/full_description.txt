@@ -1,4 +1,4 @@
-RattleRamp, U-rampada geçen 2D bir kaykay oyunu. Hareketleri tek parmakla 3×3 bir ızgaraya çiz ve kaykaycın kenara değdiği anda bırak.
+Skatepark: Chřestýš, U-rampada geçen 2D bir kaykay oyunu. Hareketleri tek parmakla 3×3 bir ızgaraya çiz ve kaykaycın kenara değdiği anda bırak.
 
 • Kenar boyunca = spin, ortadan = grab, eşkenar dörtgen = flip
 • Hareketleri tek çizgide kombolara bağla – McTwist, Rodeo, 540 Japan ve daha fazlası

@@ -1,4 +1,4 @@
-RattleRamp és un joc d'skate en 2D sobre una rampa en U. Dibuixa trucs amb un dit en una quadrícula de 3×3 i deixa anar just quan el teu skater toca el coping.
+Skatepark: Chřestýš és un joc d'skate en 2D sobre una rampa en U. Dibuixa trucs amb un dit en una quadrícula de 3×3 i deixa anar just quan el teu skater toca el coping.
 
 • Per la vora = spin, pel centre = grab, el rombe = flip
 • Encadena trucs d'un sol traç en combos: McTwist, Rodeo, 540 Japan i més

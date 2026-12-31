@@ -20,6 +20,9 @@ class L10nRo extends L10n {
   String get proButton => 'PRO ×1,5';
 
   @override
+  String get rateApp => 'EVALUEAZĂ APLICAȚIA';
+
+  @override
   String styleButton(String style) {
     return 'STIL: $style';
   }

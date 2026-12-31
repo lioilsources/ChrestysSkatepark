@@ -1,4 +1,4 @@
-RattleRamp är ett 2D-skatespel i en U-ramp. Rita trick med ett finger på ett 3×3-rutnät och släpp precis när åkaren når copingen.
+Skatepark: Chřestýš är ett 2D-skatespel i en U-ramp. Rita trick med ett finger på ett 3×3-rutnät och släpp precis när åkaren når copingen.
 
 • Längs kanten = spin, genom mitten = grab, romben = flip
 • Länka trick i ett drag till combos – McTwist, Rodeo, 540 Japan och fler

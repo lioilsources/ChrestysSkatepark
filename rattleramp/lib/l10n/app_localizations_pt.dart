@@ -20,6 +20,9 @@ class L10nPt extends L10n {
   String get proButton => 'PRO ×1,5';
 
   @override
+  String get rateApp => 'AVALIAR O APP';
+
+  @override
   String styleButton(String style) {
     return 'ESTILO: $style';
   }
@@ -155,6 +158,9 @@ class L10nPtBr extends L10nPt {
   String get proButton => 'PRO ×1,5';
 
   @override
+  String get rateApp => 'AVALIE O APP';
+
+  @override
   String styleButton(String style) {
     return 'ESTILO: $style';
   }
@@ -288,6 +294,9 @@ class L10nPtPt extends L10nPt {
 
   @override
   String get proButton => 'PRO ×1,5';
+
+  @override
+  String get rateApp => 'AVALIAR A APP';
 
   @override
   String styleButton(String style) {

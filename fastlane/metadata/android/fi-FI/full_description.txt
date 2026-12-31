@@ -1,4 +1,4 @@
-RattleRamp on 2D-skeittipeli U-rampilla. Piirrä temput yhdellä sormella 3×3-ruudukkoon ja irrota juuri, kun skeittari osuu reunaan.
+Skatepark: Chřestýš on 2D-skeittipeli U-rampilla. Piirrä temput yhdellä sormella 3×3-ruudukkoon ja irrota juuri, kun skeittari osuu reunaan.
 
 • Reunaa pitkin = spin, keskeltä = grab, vinoneliö = flip
 • Yhdistä temput yhdellä vedolla comboiksi – McTwist, Rodeo, 540 Japan ja muita

@@ -1,4 +1,4 @@
-RattleRamp é um jogo de skate 2D numa rampa U. Desenhe manobras com um dedo numa grade 3×3 e solte bem na hora em que o skatista encosta no coping.
+Skatepark: Chřestýš é um jogo de skate 2D numa rampa U. Desenhe manobras com um dedo numa grade 3×3 e solte bem na hora em que o skatista encosta no coping.
 
 • Pela borda = spin, pelo centro = grab, o losango = flip
 • Encadeie manobras num só traço em combos – McTwist, Rodeo, 540 Japan e mais

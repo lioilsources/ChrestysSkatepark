@@ -20,6 +20,9 @@ class L10nVi extends L10n {
   String get proButton => 'PRO ×1,5';
 
   @override
+  String get rateApp => 'ĐÁNH GIÁ ỨNG DỤNG';
+
+  @override
   String styleButton(String style) {
     return 'PHONG CÁCH: $style';
   }

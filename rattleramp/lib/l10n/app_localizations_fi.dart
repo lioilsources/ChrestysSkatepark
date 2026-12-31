@@ -20,6 +20,9 @@ class L10nFi extends L10n {
   String get proButton => 'PRO ×1,5';
 
   @override
+  String get rateApp => 'ARVIOI SOVELLUS';
+
+  @override
   String styleButton(String style) {
     return 'TYYLI: $style';
   }

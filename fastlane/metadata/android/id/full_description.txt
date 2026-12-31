@@ -1,4 +1,4 @@
-RattleRamp adalah game skate 2D di U-ramp. Gambar trik dengan satu jari di kisi 3×3 dan lepaskan tepat saat skater menyentuh coping.
+Skatepark: Chřestýš adalah game skate 2D di U-ramp. Gambar trik dengan satu jari di kisi 3×3 dan lepaskan tepat saat skater menyentuh coping.
 
 • Menyusuri tepi = spin, lewat tengah = grab, belah ketupat = flip
 • Sambung trik dalam satu tarikan menjadi combo – McTwist, Rodeo, 540 Japan, dan lainnya

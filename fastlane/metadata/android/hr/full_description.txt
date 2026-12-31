@@ -1,4 +1,4 @@
-RattleRamp je 2D skate igra na U-rampi. Trikove crtaš jednim prstom u mrežu 3×3 i puštaš točno kad vozač dotakne rub rampe.
+Skatepark: Chřestýš je 2D skate igra na U-rampi. Trikove crtaš jednim prstom u mrežu 3×3 i puštaš točno kad vozač dotakne rub rampe.
 
 • Po rubu = spin, kroz sredinu = grab, romb = flip
 • Spoji trikove jednim potezom u combo – McTwist, Rodeo, 540 Japan i drugi

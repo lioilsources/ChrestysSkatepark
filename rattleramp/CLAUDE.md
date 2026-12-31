@@ -26,6 +26,10 @@ lib/ui/     Flutter screens: attract, ride (HUD, hints, SwipeGrid), trick book, 
 assets/tricks.json   trick definitions
 ```
 
+Web port (Babylon.js, `../babylon/`, live at `/play/` on the repo's GitHub Pages): see `../docs/babylon.md`; after changing `lib/core/` run `dart run tool/dump_vectors.dart` and commit `../babylon/test/golden/`.
+
+Review prompt: `ol1n_liveops` decides, `lib/ui/review_moments.dart` only reports the end of a ride. No own star dialog.
+
 ## Commands
 
 ```bash
@@ -73,8 +77,12 @@ Windows shrink with speed. `inputLatency` is subtracted from release time (tune 
   Picker sits between attract and ride; 5 s countdown starts the ride with the current pick, each tap restarts it.
 - Sprites: `tool/spritegen.py` — FLUX.1-schnell NIM on the Spark (localhost only:
   `ssh -f -N -L 18030:localhost:8030 spark-99bb`) → BiRefNet cut-out in ComfyUI (`spark-99bb:8188`, one job at a
-  time, check `/queue`, ComfyUI is only up in its daytime window) → `assets/sprites/{heads,decks}/`. Check with
+  time, check `/queue`; GPU only under a broker lease, e.g. `sparkctl lease <projekt> comfyui,flux-schnell <min>`) → `assets/sprites/{heads,decks}/`. Check with
   `SNAP_DIR=/tmp/x flutter test test/avatar_sheet_test.dart`.
 - Tuning panel: 3 s long-press top-left corner on attract. In-memory only, no PIN yet (M4).
 - l10n: gen-l10n from `lib/l10n/app_cs.arb` (45 langs, output committed); store texts `../fastlane/metadata/`.
+- Store listing: texts in `../fastlane/metadata/{ios,android}/<locale>/`, privacy/support pages in `../docs/`
+  (GitHub Pages). Screenshots: `tool/store_screenshots.sh` (integration_test on the iPhone 6.9" / iPad 13"
+  simulators, landscape) → `python3 tool/upload_store_screenshots.py ios`. UI is localized (45 langs); cs and en-US
+  screenshots are the Czech UI.
 - `dart format -l 120`.

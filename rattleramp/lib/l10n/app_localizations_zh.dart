@@ -20,6 +20,9 @@ class L10nZh extends L10n {
   String get proButton => 'PRO ×1.5';
 
   @override
+  String get rateApp => '给应用评分';
+
+  @override
   String styleButton(String style) {
     return '风格：$style';
   }
@@ -153,6 +156,9 @@ class L10nZhHans extends L10nZh {
   String get proButton => 'PRO ×1.5';
 
   @override
+  String get rateApp => '给应用评分';
+
+  @override
   String styleButton(String style) {
     return '风格：$style';
   }
@@ -284,6 +290,9 @@ class L10nZhHant extends L10nZh {
 
   @override
   String get proButton => 'PRO ×1.5';
+
+  @override
+  String get rateApp => '為應用程式評分';
 
   @override
   String styleButton(String style) {

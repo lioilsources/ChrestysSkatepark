@@ -20,6 +20,9 @@ class L10nKo extends L10n {
   String get proButton => 'PRO ×1.5';
 
   @override
+  String get rateApp => '앱 평가하기';
+
+  @override
   String styleButton(String style) {
     return '스타일: $style';
   }

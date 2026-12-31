@@ -1,4 +1,4 @@
-RattleRamp is a 2D skate game on a U-ramp. Draw tricks with one finger on a 3×3 grid and let go exactly when your rider hits the coping.
+Skatepark: Chřestýš is a 2D skate game on a U-ramp. Draw tricks with one finger on a 3×3 grid and let go exactly when your rider hits the coping.
 
 • Around the edge = spin, through the centre = grab, the diamond = flip
 • Chain tricks into combos in one stroke – McTwist, Rodeo, 540 Japan and more
