@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 export const DART_THEME = fileURLToPath(new URL('../../rattleramp/lib/ui/theme.dart', import.meta.url));
+export const DART_ARB_CS = fileURLToPath(new URL('../../rattleramp/lib/l10n/app_cs.arb', import.meta.url));
 
 export const COLOR_KEYS = ['night', 'rampFill', 'rampEdge', 'coping', 'skater', 'board', 'grip', 'perfect', 'good', 'late', 'miss', 'dim'] as const;
 export type ColorKey = (typeof COLOR_KEYS)[number];
@@ -30,10 +31,13 @@ function colorValue(expr: string, consts: Record<string, number>): number {
 export function parseDartTheme(src: string = readFileSync(DART_THEME, 'utf8')): Record<string, DartStyle> {
   const consts: Record<string, number> = {};
   for (const m of src.matchAll(/^const (_\w+) = Color\(0x([0-9A-Fa-f]{8})\);/gm)) consts[m[1]] = parseInt(m[2], 16);
-  const labels: Record<string, string> = {};
-  const en = /enum ArtStyle \{([\s\S]*?);/.exec(src);
-  if (!en) throw new Error('ArtStyle enum not found');
-  for (const m of en[1].matchAll(/(\w+)\('([^']+)'\)/g)) labels[m[1]] = m[2];
+  // The web UI is Czech, so the style names come from the Czech ARB.
+  const arb: Record<string, unknown> = JSON.parse(readFileSync(DART_ARB_CS, 'utf8'));
+  const label = (id: string): string => {
+    const v = arb[`style${id[0].toUpperCase()}${id.slice(1)}`];
+    if (typeof v !== 'string') throw new Error(`style label of ${id} missing in app_cs.arb`);
+    return v;
+  };
   const out: Record<string, DartStyle> = {};
   const blocks = [...src.matchAll(/ArtStyle\.(\w+): (?:const )?StyleSpec\(/g)];
   if (blocks.length === 0) throw new Error('styleSpecs not found');
@@ -53,7 +57,7 @@ export function parseDartTheme(src: string = readFileSync(DART_THEME, 'utf8')): 
     }
     const ink = field('ink');
     out[b[1]] = {
-      label: labels[b[1]] ?? b[1].toUpperCase(),
+      label: label(b[1]),
       colors,
       ink: ink === null ? null : colorValue(ink, consts),
       glow: field('glow') === 'true',
